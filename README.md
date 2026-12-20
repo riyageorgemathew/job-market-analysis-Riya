@@ -16,6 +16,8 @@ expectations and predictions for the future.
 ## Tech Stack
 - **Python 3.10+**
 - **pandas** — data manipulation
+- FastAPI
+- React
 
 
 
@@ -43,9 +45,8 @@ expectations and predictions for the future.
 
 9. Made `clean_data.py` to use the data received from the `api.py` to use for the project
 
-10. Made `data_storage.py` hat stores the clean jobs to a file `jobs.json`. and inserts jobs to a database. the 
-   jobs.json isnt necessary since we r usinf a databasr but the ideas was to store it in the file and use it whenever needed.
+10. Made `data_analysis.py` to find the avg of all the data from API
 
-11. Downloaded tools for database. (Mysql workbench)
+11. 
 
 12. 
