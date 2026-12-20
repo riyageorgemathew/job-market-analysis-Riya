@@ -1,0 +1,802 @@
+[
+    {
+        "job_id": "5945178809",
+        "title": "Backend Software Engineer",
+        "company": "Rise Technical Recruitment",
+        "location": "Gainesville, Alachua County",
+        "date_posted": "2026-10-28T22:50:02Z",
+        "salary_min": 70000,
+        "salary_max": 100000,
+        "salary_is_predicted": "0",
+        "category": "IT Jobs",
+        "contract_type": "permanent",
+        "contract_time": "full_time",
+        "description": "Backend Software Engineer / Backend Data Engineer (Robotics Start-Up) $70,000 - $100,000  Stock Options  Start-up Environment  Real Product Ownership  Technical Progression On-site in Gainesville, FL (Relocation Package Available) Are you a Backend Software Engineer looking to take real ownership of mission-critical data systems for autonomous robots, in a hands-on, fast-moving robotics start-up environment? On offer is a unique opportunity to join a fast-growing robotics business partnering di\u2026",
+        "job_url": "https://www.adzuna.com/details/5945178809?utm_medium=api&utm_source=ee01346b",
+        "collected_at": "2026-11-12T23:18:38.305338+00:00",
+        "raw_data": {
+            "__CLASS__": "Adzuna::API::Response::Job",
+            "contract_type": "permanent",
+            "latitude": 29.642252,
+            "description": "Backend Software Engineer / Backend Data Engineer (Robotics Start-Up) $70,000 - $100,000  Stock Options  Start-up Environment  Real Product Ownership  Technical Progression On-site in Gainesville, FL (Relocation Package Available) Are you a Backend Software Engineer looking to take real ownership of mission-critical data systems for autonomous robots, in a hands-on, fast-moving robotics start-up environment? On offer is a unique opportunity to join a fast-growing robotics business partnering di\u2026",
+            "contract_time": "full_time",
+            "category": {
+                "label": "IT Jobs",
+                "tag": "it-jobs",
+                "__CLASS__": "Adzuna::API::Response::Category"
+            },
+            "created": "2026-10-28T22:50:02Z",
+            "location": {
+                "display_name": "Gainesville, Alachua County",
+                "__CLASS__": "Adzuna::API::Response::Location",
+                "area": [
+                    "US",
+                    "Florida",
+                    "Alachua County",
+                    "Gainesville"
+                ]
+            },
+            "company": {
+                "display_name": "Rise Technical Recruitment",
+                "__CLASS__": "Adzuna::API::Response::Company"
+            },
+            "salary_is_predicted": "0",
+            "id": "5945178809",
+            "title": "Backend Software Engineer",
+            "salary_min": 70000,
+            "longitude": -82.328911,
+            "salary_max": 100000,
+            "redirect_url": "https://www.adzuna.com/details/5945178809?utm_medium=api&utm_source=ee01346b",
+            "adref": "eyJhbGciOiJIUzI1NiJ9.eyJpIjoiNTk0NTE3ODgwOSIsInMiOiJSc3N0WS1fZThSRzBOc2JVWngwblpBIn0.18zkHbqEHS4zN43H2o5dL4EsVRtGWiB-86OZ5to0OaQ"
+        }
+    },
+    {
+        "job_id": "5921164922",
+        "title": "Backend Software Engineer (Robotics Data)",
+        "company": "Rovex Technologies Corporation",
+        "location": "Gainesville, Alachua County",
+        "date_posted": "2026-10-09T16:35:05Z",
+        "salary_min": 60000,
+        "salary_max": 75000,
+        "salary_is_predicted": "0",
+        "category": "IT Jobs",
+        "contract_type": null,
+        "contract_time": "full_time",
+        "description": "About Rovex Rovex is a robotics startup company based in Gainesville, FL, dedicated to the future of autonomous patient transport and hospital logistics. We are building the hardware and software systems that move people and critical supplies through healthcare environments more safely and efficiently. At Rovex, we\u2019re not just building robots; we\u2019re engineering solutions that improve the lives of patients and healthcare workers alike. Role Overview Rovex is looking for a Backend Engineer who th\u2026",
+        "job_url": "https://www.adzuna.com/details/5921164922?utm_medium=api&utm_source=ee01346b",
+        "collected_at": "2026-11-12T23:18:38.305338+00:00",
+        "raw_data": {
+            "__CLASS__": "Adzuna::API::Response::Job",
+            "latitude": 29.649294,
+            "description": "About Rovex Rovex is a robotics startup company based in Gainesville, FL, dedicated to the future of autonomous patient transport and hospital logistics. We are building the hardware and software systems that move people and critical supplies through healthcare environments more safely and efficiently. At Rovex, we\u2019re not just building robots; we\u2019re engineering solutions that improve the lives of patients and healthcare workers alike. Role Overview Rovex is looking for a Backend Engineer who th\u2026",
+            "contract_time": "full_time",
+            "category": {
+                "label": "IT Jobs",
+                "__CLASS__": "Adzuna::API::Response::Category",
+                "tag": "it-jobs"
+            },
+            "created": "2026-10-09T16:35:05Z",
+            "location": {
+                "display_name": "Gainesville, Alachua County",
+                "__CLASS__": "Adzuna::API::Response::Location",
+                "area": [
+                    "US",
+                    "Florida",
+                    "Alachua County",
+                    "Gainesville"
+                ]
+            },
+            "company": {
+                "__CLASS__": "Adzuna::API::Response::Company",
+                "display_name": "Rovex Technologies Corporation"
+            },
+            "salary_is_predicted": "0",
+            "id": "5921164922",
+            "title": "Backend Software Engineer (Robotics Data)",
+            "salary_min": 60000,
+            "longitude": -82.328656,
+            "salary_max": 75000,
+            "adref": "eyJhbGciOiJIUzI1NiJ9.eyJpIjoiNTkyMTE2NDkyMiIsInMiOiJSc3N0WS1fZThSRzBOc2JVWngwblpBIn0.C9M4HYmH-zoA_M_4kpnWJC6-xqTpcR0vB7N2xHLxCA4",
+            "redirect_url": "https://www.adzuna.com/details/5921164922?utm_medium=api&utm_source=ee01346b"
+        }
+    },
+    {
+        "job_id": "5950214018",
+        "title": "CEI Contract Support Specialist",
+        "company": "Gude Management Group",
+        "location": "Gainesville, Alachua County",
+        "date_posted": "2026-11-01T23:09:37Z",
+        "salary_min": 69340.73,
+        "salary_max": 69340.73,
+        "salary_is_predicted": "1",
+        "category": "Trade & Construction Jobs",
+        "contract_type": null,
+        "contract_time": null,
+        "description": "Job Description Job Description TO APPLY GO TO WWW.GMGCPM.COM/CAREERS A High School diploma or equivalent and four (4) years of road & bridge construction engineering inspection (CEI) experience having performed/assisted in project related duties (i.e., Materials Acceptance and Certification (MAC) System, progress and final estimates, EEO compliance, processing Construction Contract changes, etc.) or a Civil Engineering Degree. Should exercise independent judgment in planning work details and m\u2026",
+        "job_url": "https://www.adzuna.com/land/ad/5950214018?se=RsstY-_e8RG0NsbUZx0nZA&utm_medium=api&utm_source=ee01346b&v=188CF0B9D7999B0630A77BF4002077A00CCD0ECE",
+        "collected_at": "2026-11-12T23:18:38.305338+00:00",
+        "raw_data": {
+            "redirect_url": "https://www.adzuna.com/land/ad/5950214018?se=RsstY-_e8RG0NsbUZx0nZA&utm_medium=api&utm_source=ee01346b&v=188CF0B9D7999B0630A77BF4002077A00CCD0ECE",
+            "adref": "eyJhbGciOiJIUzI1NiJ9.eyJzIjoiUnNzdFktX2U4UkcwTnNiVVp4MG5aQSIsImkiOiI1OTUwMjE0MDE4In0.sMciKEor4C4IkT65mLW0dV765k97d9vI8uIuoFV0Tik",
+            "title": "CEI Contract Support Specialist",
+            "salary_max": 69340.73,
+            "salary_is_predicted": "1",
+            "id": "5950214018",
+            "created": "2026-11-01T23:09:37Z",
+            "longitude": -82.328911,
+            "location": {
+                "area": [
+                    "US",
+                    "Florida",
+                    "Alachua County",
+                    "Gainesville"
+                ],
+                "__CLASS__": "Adzuna::API::Response::Location",
+                "display_name": "Gainesville, Alachua County"
+            },
+            "company": {
+                "__CLASS__": "Adzuna::API::Response::Company",
+                "display_name": "Gude Management Group"
+            },
+            "__CLASS__": "Adzuna::API::Response::Job",
+            "salary_min": 69340.73,
+            "latitude": 29.642252,
+            "description": "Job Description Job Description TO APPLY GO TO WWW.GMGCPM.COM/CAREERS A High School diploma or equivalent and four (4) years of road & bridge construction engineering inspection (CEI) experience having performed/assisted in project related duties (i.e., Materials Acceptance and Certification (MAC) System, progress and final estimates, EEO compliance, processing Construction Contract changes, etc.) or a Civil Engineering Degree. Should exercise independent judgment in planning work details and m\u2026",
+            "category": {
+                "__CLASS__": "Adzuna::API::Response::Category",
+                "tag": "trade-construction-jobs",
+                "label": "Trade & Construction Jobs"
+            }
+        }
+    },
+    {
+        "job_id": "5862917351",
+        "title": "Senior Instrumentation Hardware Engineer",
+        "company": "University of North Florida",
+        "location": "Gainesville, Alachua County",
+        "date_posted": "2026-08-31T07:36:02Z",
+        "salary_min": 75000,
+        "salary_max": 83000,
+        "salary_is_predicted": "0",
+        "category": "Engineering Jobs",
+        "contract_type": null,
+        "contract_time": "full_time",
+        "description": "Department Institute of Utility Security and Resilience (IUSR) Compensation $75,000.00 to $83,000 Annual General Description/ Primary Purpose: This position will focus on development of DAQ hardware (sensors, I/O devices, chassis, etc.) as part of the overall APT effort, including the HVS machines, HVS Test Tracks, and both Test Roads. The role will be responsible for the design, selection, testing, installation, calibration, and maintenance of the DAQ hardware. They will work closely with the \u2026",
+        "job_url": "https://www.adzuna.com/details/5862917351?utm_medium=api&utm_source=ee01346b",
+        "collected_at": "2026-11-12T23:18:38.305338+00:00",
+        "raw_data": {
+            "id": "5862917351",
+            "salary_is_predicted": "0",
+            "title": "Senior Instrumentation Hardware Engineer",
+            "latitude": 29.642252,
+            "description": "Department Institute of Utility Security and Resilience (IUSR) Compensation $75,000.00 to $83,000 Annual General Description/ Primary Purpose: This position will focus on development of DAQ hardware (sensors, I/O devices, chassis, etc.) as part of the overall APT effort, including the HVS machines, HVS Test Tracks, and both Test Roads. The role will be responsible for the design, selection, testing, installation, calibration, and maintenance of the DAQ hardware. They will work closely with the \u2026",
+            "contract_time": "full_time",
+            "__CLASS__": "Adzuna::API::Response::Job",
+            "category": {
+                "label": "Engineering Jobs",
+                "tag": "engineering-jobs",
+                "__CLASS__": "Adzuna::API::Response::Category"
+            },
+            "company": {
+                "__CLASS__": "Adzuna::API::Response::Company",
+                "display_name": "University of North Florida"
+            },
+            "location": {
+                "display_name": "Gainesville, Alachua County",
+                "__CLASS__": "Adzuna::API::Response::Location",
+                "area": [
+                    "US",
+                    "Florida",
+                    "Alachua County",
+                    "Gainesville"
+                ]
+            },
+            "created": "2026-08-31T07:36:02Z",
+            "salary_max": 83000,
+            "adref": "eyJhbGciOiJIUzI1NiJ9.eyJzIjoiUnNzdFktX2U4UkcwTnNiVVp4MG5aQSIsImkiOiI1ODYyOTE3MzUxIn0.yn33jGSpUkdCzcFdlv-HnLycPrEUWIuaKv03alpqEjY",
+            "redirect_url": "https://www.adzuna.com/details/5862917351?utm_medium=api&utm_source=ee01346b",
+            "salary_min": 75000,
+            "longitude": -82.328911
+        }
+    },
+    {
+        "job_id": "5957123442",
+        "title": "Senior Autonomy Engineer",
+        "company": "Lumicity",
+        "location": "Gainesville, Alachua County",
+        "date_posted": "2026-11-07T09:26:46Z",
+        "salary_min": 123529.53,
+        "salary_max": 123529.53,
+        "salary_is_predicted": "1",
+        "category": "IT Jobs",
+        "contract_type": null,
+        "contract_time": null,
+        "description": "Partnered with a fast-growing robotics startup developing next-generation autonomous mobile robots (AMRs) designed to operate safely and reliably in complex, real-world environments. The company has successfully deployed its technology into real-world environments and is now scaling its autonomy engineering team as it moves toward broader commercial deployment. They are looking for a Senior Autonomy Engineer who can take ownership of core autonomy software, from navigation and perception throug\u2026",
+        "job_url": "https://www.adzuna.com/details/5957123442?utm_medium=api&utm_source=ee01346b",
+        "collected_at": "2026-11-12T23:18:38.305338+00:00",
+        "raw_data": {
+            "created": "2026-11-07T09:26:46Z",
+            "longitude": -82.328911,
+            "location": {
+                "__CLASS__": "Adzuna::API::Response::Location",
+                "area": [
+                    "US",
+                    "Florida",
+                    "Alachua County",
+                    "Gainesville"
+                ],
+                "display_name": "Gainesville, Alachua County"
+            },
+            "company": {
+                "display_name": "Lumicity",
+                "__CLASS__": "Adzuna::API::Response::Company"
+            },
+            "__CLASS__": "Adzuna::API::Response::Job",
+            "salary_min": 123529.53,
+            "description": "Partnered with a fast-growing robotics startup developing next-generation autonomous mobile robots (AMRs) designed to operate safely and reliably in complex, real-world environments. The company has successfully deployed its technology into real-world environments and is now scaling its autonomy engineering team as it moves toward broader commercial deployment. They are looking for a Senior Autonomy Engineer who can take ownership of core autonomy software, from navigation and perception throug\u2026",
+            "latitude": 29.642252,
+            "category": {
+                "label": "IT Jobs",
+                "__CLASS__": "Adzuna::API::Response::Category",
+                "tag": "it-jobs"
+            },
+            "adref": "eyJhbGciOiJIUzI1NiJ9.eyJpIjoiNTk1NzEyMzQ0MiIsInMiOiJSc3N0WS1fZThSRzBOc2JVWngwblpBIn0.dSVpqHblbdHAnozAaepqVFdhY1HX1X9XblvcIj4F2dI",
+            "redirect_url": "https://www.adzuna.com/details/5957123442?utm_medium=api&utm_source=ee01346b",
+            "title": "Senior Autonomy Engineer",
+            "salary_max": 123529.53,
+            "salary_is_predicted": "1",
+            "id": "5957123442"
+        }
+    },
+    {
+        "job_id": "5945330875",
+        "title": "Sr. Platform Engineer (Remote)",
+        "company": "Infotech Current Openings",
+        "location": "Gainesville, Alachua County",
+        "date_posted": "2026-10-29T01:34:38Z",
+        "salary_min": 232122.06,
+        "salary_max": 232122.06,
+        "salary_is_predicted": "1",
+        "category": "IT Jobs",
+        "contract_type": null,
+        "contract_time": "full_time",
+        "description": "Infotech\u00ae is seeking a Sr. Platform Engineer who is passionate about building solutions that improve the continuous delivery of the web applications and services that build our nation's roads and infrastructure. If you are driving on a highway in North America, there is a good chance Infotech software was used to build it. 88% of state transportation agencies in the U.S. use Infotech-developed software to manage their road construction projects. How's that for impact?! Who we are looking for As\u2026",
+        "job_url": "https://www.adzuna.com/details/5945330875?utm_medium=api&utm_source=ee01346b",
+        "collected_at": "2026-11-12T23:18:38.305338+00:00",
+        "raw_data": {
+            "redirect_url": "https://www.adzuna.com/details/5945330875?utm_medium=api&utm_source=ee01346b",
+            "adref": "eyJhbGciOiJIUzI1NiJ9.eyJzIjoiUnNzdFktX2U4UkcwTnNiVVp4MG5aQSIsImkiOiI1OTQ1MzMwODc1In0.8YWYyLfT7njx7tgg74FWqZNOwwfMysOBPNAe0hyZQSw",
+            "salary_max": 232122.06,
+            "longitude": -82.398712,
+            "salary_min": 232122.06,
+            "title": "Sr. Platform Engineer (Remote)",
+            "id": "5945330875",
+            "salary_is_predicted": "1",
+            "location": {
+                "area": [
+                    "US",
+                    "Florida",
+                    "Alachua County",
+                    "Gainesville"
+                ],
+                "__CLASS__": "Adzuna::API::Response::Location",
+                "display_name": "Gainesville, Alachua County"
+            },
+            "company": {
+                "__CLASS__": "Adzuna::API::Response::Company",
+                "display_name": "Infotech Current Openings"
+            },
+            "created": "2026-10-29T01:34:38Z",
+            "category": {
+                "label": "IT Jobs",
+                "tag": "it-jobs",
+                "__CLASS__": "Adzuna::API::Response::Category"
+            },
+            "description": "Infotech\u00ae is seeking a Sr. Platform Engineer who is passionate about building solutions that improve the continuous delivery of the web applications and services that build our nation's roads and infrastructure. If you are driving on a highway in North America, there is a good chance Infotech software was used to build it. 88% of state transportation agencies in the U.S. use Infotech-developed software to manage their road construction projects. How's that for impact?! Who we are looking for As\u2026",
+            "latitude": 29.603689,
+            "contract_time": "full_time",
+            "__CLASS__": "Adzuna::API::Response::Job"
+        }
+    },
+    {
+        "job_id": "5913636841",
+        "title": "Tech Lead, Android Core Product - Gainesville, FL, USA",
+        "company": "Speechify",
+        "location": "Gainesville, Alachua County",
+        "date_posted": "2026-10-06T06:31:21Z",
+        "salary_min": 140000,
+        "salary_max": 200000,
+        "salary_is_predicted": "0",
+        "category": "IT Jobs",
+        "contract_type": null,
+        "contract_time": "full_time",
+        "description": "The mission of Speechify is to make sure that reading is never a barrier to learning. Over 50 million people use Speechify\u2019s text-to-speech products to turn whatever they\u2019re reading \u2013 PDFs, books, Google Docs, news articles, websites \u2013 into audio, so they can read faster, read more, and remember more. Speechify\u2019s text-to-speech reading products include its iOS app, Android App, Mac App, Chrome Extension, and Web App. Google recently named Speechify the Chrome Extension of the Year and Apple nam\u2026",
+        "job_url": "https://www.adzuna.com/details/5913636841?utm_medium=api&utm_source=ee01346b",
+        "collected_at": "2026-11-12T23:18:38.305338+00:00",
+        "raw_data": {
+            "salary_is_predicted": "0",
+            "id": "5913636841",
+            "title": "Tech Lead, Android Core Product - Gainesville, FL, USA",
+            "__CLASS__": "Adzuna::API::Response::Job",
+            "latitude": 29.642252,
+            "description": "The mission of Speechify is to make sure that reading is never a barrier to learning. Over 50 million people use Speechify\u2019s text-to-speech products to turn whatever they\u2019re reading \u2013 PDFs, books, Google Docs, news articles, websites \u2013 into audio, so they can read faster, read more, and remember more. Speechify\u2019s text-to-speech reading products include its iOS app, Android App, Mac App, Chrome Extension, and Web App. Google recently named Speechify the Chrome Extension of the Year and Apple nam\u2026",
+            "contract_time": "full_time",
+            "category": {
+                "__CLASS__": "Adzuna::API::Response::Category",
+                "tag": "it-jobs",
+                "label": "IT Jobs"
+            },
+            "created": "2026-10-06T06:31:21Z",
+            "location": {
+                "display_name": "Gainesville, Alachua County",
+                "__CLASS__": "Adzuna::API::Response::Location",
+                "area": [
+                    "US",
+                    "Florida",
+                    "Alachua County",
+                    "Gainesville"
+                ]
+            },
+            "company": {
+                "__CLASS__": "Adzuna::API::Response::Company",
+                "display_name": "Speechify"
+            },
+            "salary_max": 200000,
+            "redirect_url": "https://www.adzuna.com/details/5913636841?utm_medium=api&utm_source=ee01346b",
+            "adref": "eyJhbGciOiJIUzI1NiJ9.eyJzIjoiUnNzdFktX2U4UkcwTnNiVVp4MG5aQSIsImkiOiI1OTEzNjM2ODQxIn0.2NjtggbN0VPz2Y9ZXhNttwCgD93jYmTdbfX0YhCj3Dc",
+            "salary_min": 140000,
+            "longitude": -82.328911
+        }
+    },
+    {
+        "job_id": "5938337409",
+        "title": "Robotics Electrical Engineer",
+        "company": "Rovex Technologies Corporation",
+        "location": "Gainesville, Alachua County",
+        "date_posted": "2026-10-22T16:55:34Z",
+        "salary_min": 80000,
+        "salary_max": 100000,
+        "salary_is_predicted": "0",
+        "category": "Engineering Jobs",
+        "contract_type": null,
+        "contract_time": "full_time",
+        "description": "About Rovex Rovex is building autonomous robots that help hospitals operate more efficiently so healthcare professionals can focus on what matters most: patient care. Our robots automate routine tasks such as transportation, logistics, and environmental monitoring, enabling healthcare systems to improve efficiency while enhancing the patient experience. We're a fast-growing robotics startup bringing together experts in robotics, AI, and healthcare to solve real-world problems. Our team works ha\u2026",
+        "job_url": "https://www.adzuna.com/details/5938337409?utm_medium=api&utm_source=ee01346b",
+        "collected_at": "2026-11-12T23:18:38.305338+00:00",
+        "raw_data": {
+            "redirect_url": "https://www.adzuna.com/details/5938337409?utm_medium=api&utm_source=ee01346b",
+            "adref": "eyJhbGciOiJIUzI1NiJ9.eyJzIjoiUnNzdFktX2U4UkcwTnNiVVp4MG5aQSIsImkiOiI1OTM4MzM3NDA5In0.PseQ7oBj_NMU7r6bGEMFWdnuT5E6j638ShXDc8gaaG8",
+            "salary_max": 100000,
+            "longitude": -82.328656,
+            "salary_min": 80000,
+            "title": "Robotics Electrical Engineer",
+            "id": "5938337409",
+            "salary_is_predicted": "0",
+            "company": {
+                "__CLASS__": "Adzuna::API::Response::Company",
+                "display_name": "Rovex Technologies Corporation"
+            },
+            "location": {
+                "area": [
+                    "US",
+                    "Florida",
+                    "Alachua County",
+                    "Gainesville"
+                ],
+                "__CLASS__": "Adzuna::API::Response::Location",
+                "display_name": "Gainesville, Alachua County"
+            },
+            "created": "2026-10-22T16:55:34Z",
+            "latitude": 29.649294,
+            "contract_time": "full_time",
+            "description": "About Rovex Rovex is building autonomous robots that help hospitals operate more efficiently so healthcare professionals can focus on what matters most: patient care. Our robots automate routine tasks such as transportation, logistics, and environmental monitoring, enabling healthcare systems to improve efficiency while enhancing the patient experience. We're a fast-growing robotics startup bringing together experts in robotics, AI, and healthcare to solve real-world problems. Our team works ha\u2026",
+            "__CLASS__": "Adzuna::API::Response::Job",
+            "category": {
+                "label": "Engineering Jobs",
+                "__CLASS__": "Adzuna::API::Response::Category",
+                "tag": "engineering-jobs"
+            }
+        }
+    },
+    {
+        "job_id": "5907892590",
+        "title": "Society of Women Engineers ( SWE ) WE26 Conference Attendees (11/2026) Intern and Entry Level Positions - Locations across the US",
+        "company": "Jacobs",
+        "location": "Gainesville, Alachua County",
+        "date_posted": "2026-10-02T07:05:10Z",
+        "salary_min": 38180.39,
+        "salary_max": 38180.39,
+        "salary_is_predicted": "1",
+        "category": "Engineering Jobs",
+        "contract_type": null,
+        "contract_time": null,
+        "description": "We are seeking Interns and Entry Level Engineers, Scientists, Construction Management Professionals, and Architects, to join teams across North America. You'll impact the world around you by helping us solve real-life challenges. YOU are the future of our company. We'll rely on you to provide support to our teams on critical projects while fostering a culture of continuous learning and inclusion as you bring fresh ideas to the table. You'll work alongside professional engineers and designers, g\u2026",
+        "job_url": "https://www.adzuna.com/details/5907892590?utm_medium=api&utm_source=ee01346b",
+        "collected_at": "2026-11-12T23:18:38.305338+00:00",
+        "raw_data": {
+            "category": {
+                "label": "Engineering Jobs",
+                "tag": "engineering-jobs",
+                "__CLASS__": "Adzuna::API::Response::Category"
+            },
+            "salary_min": 38180.39,
+            "__CLASS__": "Adzuna::API::Response::Job",
+            "description": "We are seeking Interns and Entry Level Engineers, Scientists, Construction Management Professionals, and Architects, to join teams across North America. You'll impact the world around you by helping us solve real-life challenges. YOU are the future of our company. We'll rely on you to provide support to our teams on critical projects while fostering a culture of continuous learning and inclusion as you bring fresh ideas to the table. You'll work alongside professional engineers and designers, g\u2026",
+            "latitude": 29.653927,
+            "created": "2026-10-02T07:05:10Z",
+            "location": {
+                "__CLASS__": "Adzuna::API::Response::Location",
+                "display_name": "Gainesville, Alachua County",
+                "area": [
+                    "US",
+                    "Florida",
+                    "Alachua County",
+                    "Gainesville"
+                ]
+            },
+            "longitude": -82.350508,
+            "company": {
+                "display_name": "Jacobs",
+                "__CLASS__": "Adzuna::API::Response::Company"
+            },
+            "salary_is_predicted": "1",
+            "id": "5907892590",
+            "salary_max": 38180.39,
+            "redirect_url": "https://www.adzuna.com/details/5907892590?utm_medium=api&utm_source=ee01346b",
+            "adref": "eyJhbGciOiJIUzI1NiJ9.eyJzIjoiUnNzdFktX2U4UkcwTnNiVVp4MG5aQSIsImkiOiI1OTA3ODkyNTkwIn0.alP34kaVe80wq1IOo_VmubTBZCxvHBaVbylBC3Si7y8",
+            "title": "Society of Women Engineers ( SWE ) WE26 Conference Attendees (11/2026) Intern and Entry Level Positions - Locations across the US"
+        }
+    },
+    {
+        "job_id": "5942984470",
+        "title": "Senior Autonomy Engineer - Robotics",
+        "company": "Rise Technical Recruitment",
+        "location": "Gainesville, Alachua County",
+        "date_posted": "2026-10-26T22:26:40Z",
+        "salary_min": 140000,
+        "salary_max": 200000,
+        "salary_is_predicted": "0",
+        "category": "Engineering Jobs",
+        "contract_type": "permanent",
+        "contract_time": "full_time",
+        "description": "Senior Autonomy Engineer - Robotics $140,000 - $200,000  Equity/Stock Options  Technical Ownership  Long-Term Progression On-Site in Gainesville, Florida - Relocation Support Provided! Are you looking to take full ownership of an autonomy stack that will be deployed in real hospitals, solving real navigation and reliability problems at scale? Do you want to join an early-stage robotics startup where your technical decisions directly shape the product, the roadmap, and how a fleet performs in th\u2026",
+        "job_url": "https://www.adzuna.com/details/5942984470?utm_medium=api&utm_source=ee01346b",
+        "collected_at": "2026-11-12T23:18:38.305338+00:00",
+        "raw_data": {
+            "location": {
+                "display_name": "Gainesville, Alachua County",
+                "__CLASS__": "Adzuna::API::Response::Location",
+                "area": [
+                    "US",
+                    "Florida",
+                    "Alachua County",
+                    "Gainesville"
+                ]
+            },
+            "company": {
+                "display_name": "Rise Technical Recruitment",
+                "__CLASS__": "Adzuna::API::Response::Company"
+            },
+            "created": "2026-10-26T22:26:40Z",
+            "contract_time": "full_time",
+            "description": "Senior Autonomy Engineer - Robotics $140,000 - $200,000  Equity/Stock Options  Technical Ownership  Long-Term Progression On-Site in Gainesville, Florida - Relocation Support Provided! Are you looking to take full ownership of an autonomy stack that will be deployed in real hospitals, solving real navigation and reliability problems at scale? Do you want to join an early-stage robotics startup where your technical decisions directly shape the product, the roadmap, and how a fleet performs in th\u2026",
+            "latitude": 29.642252,
+            "contract_type": "permanent",
+            "__CLASS__": "Adzuna::API::Response::Job",
+            "category": {
+                "tag": "engineering-jobs",
+                "__CLASS__": "Adzuna::API::Response::Category",
+                "label": "Engineering Jobs"
+            },
+            "title": "Senior Autonomy Engineer - Robotics",
+            "id": "5942984470",
+            "salary_is_predicted": "0",
+            "longitude": -82.328911,
+            "salary_min": 140000,
+            "adref": "eyJhbGciOiJIUzI1NiJ9.eyJzIjoiUnNzdFktX2U4UkcwTnNiVVp4MG5aQSIsImkiOiI1OTQyOTg0NDcwIn0.iXi77e_g1KASQ_rm9AtrW3_ZNZQZyXKXZA9HzStWH6U",
+            "redirect_url": "https://www.adzuna.com/details/5942984470?utm_medium=api&utm_source=ee01346b",
+            "salary_max": 200000
+        }
+    },
+    {
+        "job_id": "5956557710",
+        "title": "Industrial Engineer 2",
+        "company": "Fox Factory",
+        "location": "Gainesville, Alachua County",
+        "date_posted": "2026-11-07T01:08:32Z",
+        "salary_min": 100889.2,
+        "salary_max": 100889.2,
+        "salary_is_predicted": "1",
+        "category": "Engineering Jobs",
+        "contract_type": null,
+        "contract_time": "full_time",
+        "description": "What We Do FOX Factory designs, engineers, manufactures and markets performance-defining products and systems for customers worldwide. Our premium brand, performance-defining products and systems are used primarily on bicycles, side-by-side vehicles, on-road vehicles with and without off-road capabilities, off-road vehicles and trucks, all-terrain vehicles, snowmobiles, specialty vehicles and applications, motorcycles, and commercial trucks. Some of our products are specifically designed for an\u2026",
+        "job_url": "https://www.adzuna.com/details/5956557710?utm_medium=api&utm_source=ee01346b",
+        "collected_at": "2026-11-12T23:18:38.305338+00:00",
+        "raw_data": {
+            "description": "What We Do FOX Factory designs, engineers, manufactures and markets performance-defining products and systems for customers worldwide. Our premium brand, performance-defining products and systems are used primarily on bicycles, side-by-side vehicles, on-road vehicles with and without off-road capabilities, off-road vehicles and trucks, all-terrain vehicles, snowmobiles, specialty vehicles and applications, motorcycles, and commercial trucks. Some of our products are specifically designed for an\u2026",
+            "latitude": 29.642252,
+            "contract_time": "full_time",
+            "__CLASS__": "Adzuna::API::Response::Job",
+            "category": {
+                "tag": "engineering-jobs",
+                "__CLASS__": "Adzuna::API::Response::Category",
+                "label": "Engineering Jobs"
+            },
+            "company": {
+                "display_name": "Fox Factory",
+                "__CLASS__": "Adzuna::API::Response::Company"
+            },
+            "location": {
+                "__CLASS__": "Adzuna::API::Response::Location",
+                "display_name": "Gainesville, Alachua County",
+                "area": [
+                    "US",
+                    "Florida",
+                    "Alachua County",
+                    "Gainesville"
+                ]
+            },
+            "created": "2026-11-07T01:08:32Z",
+            "id": "5956557710",
+            "salary_is_predicted": "1",
+            "title": "Industrial Engineer 2",
+            "salary_min": 100889.2,
+            "longitude": -82.328911,
+            "salary_max": 100889.2,
+            "redirect_url": "https://www.adzuna.com/details/5956557710?utm_medium=api&utm_source=ee01346b",
+            "adref": "eyJhbGciOiJIUzI1NiJ9.eyJzIjoiUnNzdFktX2U4UkcwTnNiVVp4MG5aQSIsImkiOiI1OTU2NTU3NzEwIn0.9qDgfQMNIatP3rT2idLob7Lo1aiLK1S1KP-Qu1tW8eo"
+        }
+    },
+    {
+        "job_id": "5830892033",
+        "title": "Senior Autonomy Engineer - Robotics",
+        "company": "Rovex Technologies Corporation",
+        "location": "Gainesville, Alachua County",
+        "date_posted": "2026-08-06T16:28:58Z",
+        "salary_min": 140000,
+        "salary_max": 200000,
+        "salary_is_predicted": "0",
+        "category": "Engineering Jobs",
+        "contract_type": null,
+        "contract_time": "full_time",
+        "description": "About Rovex Rovex is building autonomous robots that help hospitals operate more efficiently so healthcare professionals can focus on what matters most: patient care. Our robots automate routine tasks such as patient transportation, logistics, and environmental monitoring, enabling healthcare systems to improve efficiency while enhancing the patient experience. We're a fast-growing robotics startup bringing together experts in robotics, AI, and healthcare to solve real-world problems. Our team \u2026",
+        "job_url": "https://www.adzuna.com/details/5830892033?utm_medium=api&utm_source=ee01346b",
+        "collected_at": "2026-11-12T23:18:38.305338+00:00",
+        "raw_data": {
+            "salary_max": 200000,
+            "redirect_url": "https://www.adzuna.com/details/5830892033?utm_medium=api&utm_source=ee01346b",
+            "adref": "eyJhbGciOiJIUzI1NiJ9.eyJpIjoiNTgzMDg5MjAzMyIsInMiOiJSc3N0WS1fZThSRzBOc2JVWngwblpBIn0.uTOe5jRoKVFk4M9gmd7BNHrvVMvmDB_xT9KTQiQAtok",
+            "salary_min": 140000,
+            "longitude": -82.328911,
+            "salary_is_predicted": "0",
+            "id": "5830892033",
+            "title": "Senior Autonomy Engineer - Robotics",
+            "__CLASS__": "Adzuna::API::Response::Job",
+            "description": "About Rovex Rovex is building autonomous robots that help hospitals operate more efficiently so healthcare professionals can focus on what matters most: patient care. Our robots automate routine tasks such as patient transportation, logistics, and environmental monitoring, enabling healthcare systems to improve efficiency while enhancing the patient experience. We're a fast-growing robotics startup bringing together experts in robotics, AI, and healthcare to solve real-world problems. Our team \u2026",
+            "latitude": 29.642252,
+            "contract_time": "full_time",
+            "category": {
+                "__CLASS__": "Adzuna::API::Response::Category",
+                "tag": "engineering-jobs",
+                "label": "Engineering Jobs"
+            },
+            "created": "2026-08-06T16:28:58Z",
+            "company": {
+                "display_name": "Rovex Technologies Corporation",
+                "__CLASS__": "Adzuna::API::Response::Company"
+            },
+            "location": {
+                "__CLASS__": "Adzuna::API::Response::Location",
+                "display_name": "Gainesville, Alachua County",
+                "area": [
+                    "US",
+                    "Florida",
+                    "Alachua County",
+                    "Gainesville"
+                ]
+            }
+        }
+    },
+    {
+        "job_id": "5845608128",
+        "title": "Robotics Test QA Technician",
+        "company": "Rovex Technologies Corporation",
+        "location": "Gainesville, Alachua County",
+        "date_posted": "2026-08-17T18:15:30Z",
+        "salary_min": 51409.79,
+        "salary_max": 51409.79,
+        "salary_is_predicted": "1",
+        "category": "Engineering Jobs",
+        "contract_type": null,
+        "contract_time": "part_time",
+        "description": "About the Role $20\u2013$22/hour | Approximately 8\u201330 hours per week Rovex is a robotics company in Gainesville, FL building autonomous mobile robots designed to support hospital operations and improve the way healthcare teams move people, materials, and resources throughout their facilities. Rovex is looking for a meticulous, reliable, and technically curious Robotics Test QA Technician to help us test and improve Rovi , our robotic platform. In this role, you will be responsible for hands-on testi\u2026",
+        "job_url": "https://www.adzuna.com/details/5845608128?utm_medium=api&utm_source=ee01346b",
+        "collected_at": "2026-11-12T23:18:38.305338+00:00",
+        "raw_data": {
+            "title": "Robotics Test QA Technician",
+            "id": "5845608128",
+            "salary_is_predicted": "1",
+            "location": {
+                "display_name": "Gainesville, Alachua County",
+                "__CLASS__": "Adzuna::API::Response::Location",
+                "area": [
+                    "US",
+                    "Florida",
+                    "Alachua County",
+                    "Gainesville"
+                ]
+            },
+            "company": {
+                "display_name": "Rovex Technologies Corporation",
+                "__CLASS__": "Adzuna::API::Response::Company"
+            },
+            "created": "2026-08-17T18:15:30Z",
+            "latitude": 29.642252,
+            "description": "About the Role $20\u2013$22/hour | Approximately 8\u201330 hours per week Rovex is a robotics company in Gainesville, FL building autonomous mobile robots designed to support hospital operations and improve the way healthcare teams move people, materials, and resources throughout their facilities. Rovex is looking for a meticulous, reliable, and technically curious Robotics Test QA Technician to help us test and improve Rovi , our robotic platform. In this role, you will be responsible for hands-on testi\u2026",
+            "contract_time": "part_time",
+            "__CLASS__": "Adzuna::API::Response::Job",
+            "category": {
+                "label": "Engineering Jobs",
+                "tag": "engineering-jobs",
+                "__CLASS__": "Adzuna::API::Response::Category"
+            },
+            "redirect_url": "https://www.adzuna.com/details/5845608128?utm_medium=api&utm_source=ee01346b",
+            "adref": "eyJhbGciOiJIUzI1NiJ9.eyJpIjoiNTg0NTYwODEyOCIsInMiOiJSc3N0WS1fZThSRzBOc2JVWngwblpBIn0.xwXE2yXCAHMROnXP7yvQsqV2R4qU6VdppaWMRiYYU0g",
+            "salary_max": 51409.79,
+            "longitude": -82.328911,
+            "salary_min": 51409.79
+        }
+    },
+    {
+        "job_id": "5460592136",
+        "title": "Professor of Practice",
+        "company": "University of Florida",
+        "location": "Gainesville, Alachua County",
+        "date_posted": "2025-10-23T06:29:26Z",
+        "salary_min": 161673.75,
+        "salary_max": 161673.75,
+        "salary_is_predicted": "1",
+        "category": "Engineering Jobs",
+        "contract_type": null,
+        "contract_time": "full_time",
+        "description": "Classification Title: Professor of Practice Job Description: The Herbert Wertheim College of Engineering at the University of Florida invites applications for a 12-month, time-limited, non-tenure track, full-time, Professor of Practice in the Florida Applied Research in Engineering (FLARE) Unit. Initial appointment is for one year, and annual reappointment is expected based on availability and performance. FLARE focuses on proprietary, applied, and classified research in partnership with facult\u2026",
+        "job_url": "https://www.adzuna.com/details/5460592136?utm_medium=api&utm_source=ee01346b",
+        "collected_at": "2026-11-12T23:18:38.305338+00:00",
+        "raw_data": {
+            "id": "5460592136",
+            "salary_is_predicted": "1",
+            "title": "Professor of Practice",
+            "category": {
+                "__CLASS__": "Adzuna::API::Response::Category",
+                "tag": "engineering-jobs",
+                "label": "Engineering Jobs"
+            },
+            "description": "Classification Title: Professor of Practice Job Description: The Herbert Wertheim College of Engineering at the University of Florida invites applications for a 12-month, time-limited, non-tenure track, full-time, Professor of Practice in the Florida Applied Research in Engineering (FLARE) Unit. Initial appointment is for one year, and annual reappointment is expected based on availability and performance. FLARE focuses on proprietary, applied, and classified research in partnership with facult\u2026",
+            "contract_time": "full_time",
+            "latitude": 29.642252,
+            "__CLASS__": "Adzuna::API::Response::Job",
+            "company": {
+                "__CLASS__": "Adzuna::API::Response::Company",
+                "display_name": "University of Florida"
+            },
+            "location": {
+                "area": [
+                    "US",
+                    "Florida",
+                    "Alachua County",
+                    "Gainesville"
+                ],
+                "__CLASS__": "Adzuna::API::Response::Location",
+                "display_name": "Gainesville, Alachua County"
+            },
+            "created": "2025-10-23T06:29:26Z",
+            "salary_max": 161673.75,
+            "adref": "eyJhbGciOiJIUzI1NiJ9.eyJpIjoiNTQ2MDU5MjEzNiIsInMiOiJSc3N0WS1fZThSRzBOc2JVWngwblpBIn0.DDXScwID_axlNWdSjx88lvPep3ybaL8Xu-gYzShuRQQ",
+            "redirect_url": "https://www.adzuna.com/details/5460592136?utm_medium=api&utm_source=ee01346b",
+            "salary_min": 161673.75,
+            "longitude": -82.328911
+        }
+    },
+    {
+        "job_id": "5848096432",
+        "title": "Water/Wastewater Project Manager",
+        "company": "BluMetric Environmental Inc.",
+        "location": "Gainesville, Alachua County",
+        "date_posted": "2026-08-19T07:01:59Z",
+        "salary_min": 105173.62,
+        "salary_max": 105173.62,
+        "salary_is_predicted": "1",
+        "category": "Engineering Jobs",
+        "contract_type": null,
+        "contract_time": "full_time",
+        "description": "The Opportunity: Gemini Water is looking for a dynamic water/wastewater Project Manager who is accountable for delivering complex water and wastewater treatment projects from concept through design, integration, commissioning, and in-service support, under the direction of the Director, Project Delivery. The Project Manager will collaborate closely with multidisciplinary teams, including engineers, designers, technical specialists, contractors, and clients, to ensure projects are delivered safe\u2026",
+        "job_url": "https://www.adzuna.com/details/5848096432?utm_medium=api&utm_source=ee01346b",
+        "collected_at": "2026-11-12T23:18:38.305338+00:00",
+        "raw_data": {
+            "title": "Water/Wastewater Project Manager",
+            "id": "5848096432",
+            "salary_is_predicted": "1",
+            "company": {
+                "__CLASS__": "Adzuna::API::Response::Company",
+                "display_name": "BluMetric Environmental Inc."
+            },
+            "location": {
+                "display_name": "Gainesville, Alachua County",
+                "__CLASS__": "Adzuna::API::Response::Location",
+                "area": [
+                    "US",
+                    "Florida",
+                    "Alachua County",
+                    "Gainesville"
+                ]
+            },
+            "created": "2026-08-19T07:01:59Z",
+            "category": {
+                "label": "Engineering Jobs",
+                "__CLASS__": "Adzuna::API::Response::Category",
+                "tag": "engineering-jobs"
+            },
+            "latitude": 29.603689,
+            "description": "The Opportunity: Gemini Water is looking for a dynamic water/wastewater Project Manager who is accountable for delivering complex water and wastewater treatment projects from concept through design, integration, commissioning, and in-service support, under the direction of the Director, Project Delivery. The Project Manager will collaborate closely with multidisciplinary teams, including engineers, designers, technical specialists, contractors, and clients, to ensure projects are delivered safe\u2026",
+            "contract_time": "full_time",
+            "__CLASS__": "Adzuna::API::Response::Job",
+            "adref": "eyJhbGciOiJIUzI1NiJ9.eyJpIjoiNTg0ODA5NjQzMiIsInMiOiJSc3N0WS1fZThSRzBOc2JVWngwblpBIn0.xV7-fYZhELTFGfRk8cZVgyPaxDeJwAtWgzUsytBc0_Q",
+            "redirect_url": "https://www.adzuna.com/details/5848096432?utm_medium=api&utm_source=ee01346b",
+            "salary_max": 105173.62,
+            "longitude": -82.398712,
+            "salary_min": 105173.62
+        }
+    },
+    {
+        "job_id": "5463994161",
+        "title": "Engineer IV - Development Review",
+        "company": "City of Gainesville",
+        "location": "Gainesville, Alachua County",
+        "date_posted": "2025-10-25T07:14:57Z",
+        "salary_min": 93586.91,
+        "salary_max": 93586.91,
+        "salary_is_predicted": "1",
+        "category": "Energy, Oil & Gas Jobs",
+        "contract_type": "contract",
+        "contract_time": "full_time",
+        "description": "If you are an Internal City Employee, Retiree or Dependent/Survivor of a City Employee please apply internally via Career Icon in your Workday account. Make a di\ufb00erence in the community you live in! As a Community Builder\u2014an employee with the City of Gainesville\u2014 you will have a direct hand in building and improving your community and making a visible impact on the lives of your neighbors. Working for local government is more than a job, it\u2019s a chance to contribute to community success and to h\u2026",
+        "job_url": "https://www.adzuna.com/details/5463994161?utm_medium=api&utm_source=ee01346b",
+        "collected_at": "2026-11-12T23:18:38.305338+00:00",
+        "raw_data": {
+            "title": "Engineer IV - Development Review",
+            "id": "5463994161",
+            "salary_is_predicted": "1",
+            "company": {
+                "__CLASS__": "Adzuna::API::Response::Company",
+                "display_name": "City of Gainesville"
+            },
+            "location": {
+                "area": [
+                    "US",
+                    "Florida",
+                    "Alachua County",
+                    "Gainesville"
+                ],
+                "__CLASS__": "Adzuna::API::Response::Location",
+                "display_name": "Gainesville, Alachua County"
+            },
+            "created": "2025-10-25T07:14:57Z",
+            "category": {
+                "tag": "energy-oil-gas-jobs",
+                "__CLASS__": "Adzuna::API::Response::Category",
+                "label": "Energy, Oil & Gas Jobs"
+            },
+            "latitude": 29.642252,
+            "description": "If you are an Internal City Employee, Retiree or Dependent/Survivor of a City Employee please apply internally via Career Icon in your Workday account. Make a di\ufb00erence in the community you live in! As a Community Builder\u2014an employee with the City of Gainesville\u2014 you will have a direct hand in building and improving your community and making a visible impact on the lives of your neighbors. Working for local government is more than a job, it\u2019s a chance to contribute to community success and to h\u2026",
+            "contract_time": "full_time",
+            "__CLASS__": "Adzuna::API::Response::Job",
+            "contract_type": "contract",
+            "redirect_url": "https://www.adzuna.com/details/5463994161?utm_medium=api&utm_source=ee01346b",
+            "adref": "eyJhbGciOiJIUzI1NiJ9.eyJzIjoiUnNzdFktX2U4UkcwTnNiVVp4MG5aQSIsImkiOiI1NDYzOTk0MTYxIn0.kRqb51HoVl1du0acMnghEMQcHhpdiQJ9DwGFUfAX8uA",
+            "salary_max": 93586.91,
+            "longitude": -82.328911,
+            "salary_min": 93586.91
+        }
+    }
+]

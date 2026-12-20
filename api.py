@@ -1,3 +1,5 @@
+# Actually gets information from the information from the API
+
 import os
 import requests
 from dotenv import load_dotenv

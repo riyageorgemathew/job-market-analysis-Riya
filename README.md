@@ -37,6 +37,15 @@ expectations and predictions for the future.
 
 6. Created a `.gitignore` file and added `.env` so the credentials will not be shared when committed to Git.
 
-7. Made file `adzuna_tesring.py` to test getting active listing from Adzuna
+7. Made file `adzuna_tesring.py` and `env_testing.py` to test getting active listing from Adzuna
 
-8. Made `api.py` to use the api for the project
+8. Made `api.py` to use the api for the project.
+
+9. Made `clean_data.py` to use the data received from the `api.py` to use for the project
+
+10. Made `data_storage.py` hat stores the clean jobs to a file `jobs.json`. and inserts jobs to a database. the 
+   jobs.json isnt necessary since we r usinf a databasr but the ideas was to store it in the file and use it whenever needed.
+
+11. Downloaded tools for database. (Mysql workbench)
+
+12. 

@@ -1,3 +1,5 @@
+#tests getting the information in JSON from the adzuna API
+
 import os
 import requests
 from dotenv import load_dotenv
