@@ -45,7 +45,7 @@ expectations and predictions for the future.
 
 9. Made `clean_data.py` to use the data received from the `api.py` to use for the project
 
-10. Made `data_analysis.py` to find the avg of all the data from API
+10. Made `data_analysis.py` to find the avg of all the data from the API.
 
 11. 
 
