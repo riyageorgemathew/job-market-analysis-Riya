@@ -64,3 +64,9 @@ def most_common_skills(df):
         skill_counts[skill] = count
 
     return pd.Series(skill_counts).sort_values(ascending=False)
+
+def most_common_locations(df):
+    return df["location"].value_counts()
+
+def most_listed_companies(df):
+    return df["company"].value_counts()
